@@ -1,3 +1,6 @@
-# Sample Home Page
+# Studieteknik
+### Se Målpind
 
-General Information about our project 
+
+
+
